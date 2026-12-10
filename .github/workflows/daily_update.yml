@@ -3,7 +3,8 @@ name: Daily Air Quality Update
 on:
   # Run every day at 04:07 UTC (06:07 Madrid time)
   schedule:
-    - cron: "8 5 * * *"
+    - cron: "7 9 * * *"
+      timezone: "Europe/Madrid"
 
   # Allow manual trigger with optional date for backfill
   workflow_dispatch:
